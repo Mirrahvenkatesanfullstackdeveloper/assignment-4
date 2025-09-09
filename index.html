@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unique Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="glass">
+    <div class="logo">🌟 My Portfolio</div>
+    <nav id="nav" class="nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hamburger" id="hamburger">☰</div>
+  </header>
+
+  <main class="container">
+    <section class="intro glass">
+      <h1>Hello, I'm Mirrah mangaiyar karasi </h1>
+      <p>Creative Developer & Designer </p>
+    </section>
+
+    <section class="portfolio">
+      <h2>My Work</h2>
+      <div class="portfolio-grid">
+        <div class="card glass">Project 1
+          <img src="./pro 1.jpg" alt="">
+        </div>
+        <div class="card glass">Project 2
+          <img src="./pro2.jpg" alt="">
+        </div>
+        <div class="card glass">Project 3
+          <img src="./pro 3.jpg" alt="">
+        </div>
+          <!-- Contact Form Section -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 mirrah mangaiyar karasi. All rights reserved.</p>
+  </footer>
+       
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const nav = document.getElementById("nav");
+    hamburger.addEventListener("click", () => {
+      nav.classList.toggle("active");
+    });
+  </script>
+</body>
+</html>
